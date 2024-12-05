@@ -7,7 +7,15 @@
 [꼬리말(선택 사항)]
 
 타입의 경우 issue의 라벨과 비슷한 형식 입니다. 
-build:, chore:, ci:, docs:, style:, refactor:, perf:, test: 등을 사용해주시면 됩니다. 
+
+    feat: A new feature
+    fix: A bug fix
+    docs: Changes to documentation
+    style: Formatting, missing semi colons, etc; no code change
+    refactor: Refactoring production code
+    test: Adding tests, refactoring test; no production code change
+    chore: Updating build tasks, package manager configs, etc; no production code change
+
 
 ## 예시 (예시는 영문이지만, 한글로 작성해도 좋습니다.)
 
